@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.log
+.mypi/
+store/
+
+# drops you throw in stay on your own computer (the sample omen ships)
+prod/paper/*/*.ineff.json
+!prod/paper/omens/OMN-yellow-swallowtail-out-window-YSOTW-260726-bfb7.ineff.json
+
+.env
+.env*
+*.local
+Thumbs.db
+.DS_Store

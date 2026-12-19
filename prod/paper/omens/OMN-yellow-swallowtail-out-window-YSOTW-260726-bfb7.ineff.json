@@ -1,0 +1,16 @@
+{
+  "id": "OMN-yellow-swallowtail-out-window-YSOTW-260726-bfb7",
+  "service": "omens",
+  "whom": "Oman O’mente",
+  "chip": "OMN-yellow-swallowtail-out-window-YSOTW-260726-bfb7",
+  "body": "yellow swallowtail out the window",
+  "tags_raw": "omen*animal>swallowtail",
+  "event_unix": 1785088544,
+  "saved_at": 1785088544,
+  "tool": "ineffable-box",
+  "version": 2,
+  "chip_face": "OMAN",
+  "service_prefix": "OMN",
+  "source": "ineffable-box",
+  "legacy_id": "OMAN"
+}
